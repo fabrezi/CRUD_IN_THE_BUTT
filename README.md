@@ -27,4 +27,4 @@ npm run start
 
 <!--[NodeJS](fuck\image\nodejs.png)-->
 
-![NodeJS](C:\Users\projects\CRUD_IN_THE_BUTT\fuck\image\nodejs.png)
+![NodeJS](./fuck/image/nodejs.png)
