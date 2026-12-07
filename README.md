@@ -10,6 +10,7 @@ crud application.
 ```
 npm i -g @nestjs/cli
 nest new project-name
+npm run start
 ```
 
 ## TASK
