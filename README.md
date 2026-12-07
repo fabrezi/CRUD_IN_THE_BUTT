@@ -5,6 +5,13 @@ crud application.
 
 
 
+## NestJS setup
+
+```
+npm i -g @nestjs/cli
+nest new project-name
+```
+
 ## TASK
 
 - [] Setup the database with a one table
