@@ -21,3 +21,8 @@ npm run start
 - [] C# -- Bussiness and Service logic
 - [] Connect endpoints with Postman
 - [] Test if the CRUD operation are working
+
+
+## notes
+
+![NodeJS](fuck\image\nodejs.png)
